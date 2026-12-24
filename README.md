@@ -1,4 +1,12 @@
 # Hi I'm Ahmed Mostafa
-### Purple teamer|Purple team (Blue team & Red team)|Based in the UAE/Dubai, remote and local.
+### Purple teamer |Purple team (Blue team & Red team) |Based in the UAE/Dubai, remote and local.
 ## What I work with:
-Splunk|Wazuh|KQL|Sysmon|Sigma|Wireshark|MITRE ATT&CK|Linux|Windows|Metasploit|Burp Suite|CMD|Linux Bash
+### Splunk | Wazuh | KQL | Sysmon | Sigma | Wireshark | MITRE ATT&CK | Linux | Windows | Metasploit | Burp Suite | CMD | Linux Bash
+Some of my Projects:
+
+
+| My Projects | Short Description |
+| --- | --- |
+| [Strata](https://github.com/DripCovers/Strata) | Is a lightweight, offline cybersecurity toolkit for static file analysis, digital forensics, and OSINT metadata extraction. |
+
+
