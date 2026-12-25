@@ -14,3 +14,4 @@
 | Module | Description |
 | --- | --- |
 | [Web Application Security](https://github.com/DripCovers/TryHackMe-Writeups/tree/main/Web-Pentesting) | Web vulnerabilities, authentication bypass, and penetration testing techniques. |
+| [AI Security](https://github.com/DripCovers/TryHackMe-Writeups/tree/main/AI-Security) | LLM security, prompt injection, AI vulnerabilities, and security testing techniques. |
