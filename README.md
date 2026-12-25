@@ -7,8 +7,9 @@
 
 | My Projects | Short Description |
 | --- | --- |
-| [Strata](https://github.com/DripCovers/Strata) | Is a lightweight, offline cybersecurity toolkit for static file analysis, digital forensics, and OSINT metadata extraction. |
+| [Strata](https://github.com/DripCovers/Strata) | A lightweight, offline cybersecurity toolkit for static file analysis, digital forensics, and OSINT metadata extraction. |
 | [TryHackMe Writeups](https://github.com/DripCovers/TryHackMe-Writeups) | My cybersecurity lab walkthroughs covering offensive and defensive security methodologies. |
+| [CurlBrief](https://github.com/DripCovers/curlbrief) | A lightweight Linux CLI tool that transforms raw curl responses into readable, structured summaries of HTTP status codes, JSON data, HTML structure, and RDAP records. |
 
 ## My Writeups from TryHackMe:
 | Module | Description |
