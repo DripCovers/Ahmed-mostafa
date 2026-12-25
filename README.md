@@ -2,10 +2,15 @@
 ### Purple teamer | Purple team (Blue team & Red team) | Based in the UAE/Dubai, remote and local.
 ## What I work with:
 ### Splunk | Wazuh | KQL | Sysmon | Sigma | Wireshark | MITRE ATT&CK | Linux | Windows | Metasploit | Burp Suite | CMD | Linux Bash
-Some of my Projects:
+## Some of my Projects:
 
 
 | My Projects | Short Description |
 | --- | --- |
 | [Strata](https://github.com/DripCovers/Strata) | Is a lightweight, offline cybersecurity toolkit for static file analysis, digital forensics, and OSINT metadata extraction. |
 | [TryHackMe Writeups](https://github.com/DripCovers/TryHackMe-Writeups) | My cybersecurity lab walkthroughs covering offensive and defensive security methodologies. |
+
+## My Writeups from TryHackMe:
+| Module | Description |
+| --- | --- |
+| [Web Application Security](https://github.com/DripCovers/TryHackMe-Writeups/tree/main/Web-Pentesting) | Web vulnerabilities, authentication bypass, and penetration testing techniques. |
