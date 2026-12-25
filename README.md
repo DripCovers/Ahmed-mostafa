@@ -8,5 +8,4 @@ Some of my Projects:
 | My Projects | Short Description |
 | --- | --- |
 | [Strata](https://github.com/DripCovers/Strata) | Is a lightweight, offline cybersecurity toolkit for static file analysis, digital forensics, and OSINT metadata extraction. |
-
-
+| [TryHackMe Writeups](https://github.com/DripCovers/TryHackMe-Writeups) | My cybersecurity lab walkthroughs covering offensive and defensive security methodologies. |
